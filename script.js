@@ -1,6 +1,7 @@
 const filterButtons = document.querySelectorAll(".filter-button");
 const artworkCards = document.querySelectorAll(".art-card");
 const visibleCount = document.querySelector("#visible-count");
+const visibleLabel = document.querySelector("#visible-label");
 const menuToggle = document.querySelector(".menu-toggle");
 const primaryNav = document.querySelector("#primary-nav");
 const year = document.querySelector("#year");
@@ -23,6 +24,7 @@ filterButtons.forEach((button) => {
     });
 
     visibleCount.textContent = String(count);
+    visibleLabel.textContent = count === 1 ? "work" : "works";
   });
 });
 
