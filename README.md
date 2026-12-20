@@ -25,4 +25,4 @@ Then visit `http://localhost:8000`.
 
 ## Publish on GitHub Pages
 
-The workflow in `.github/workflows/pages.yml` publishes the repository root whenever changes reach `main`. Once the workflow is on `main`, check the **Deploy static site to GitHub Pages** run for the published URL. This public repository can use GitHub Pages on the Free plan. The workflow's **Configure Pages** step initializes the site; in **Settings > Pages**, make sure its visibility is public so anyone can visit it.
+This public repository is configured to publish with GitHub Actions and can use Pages on the Free plan. The workflow in `.github/workflows/pages.yml` publishes the repository root whenever changes reach `main`; check the **Deploy static site to GitHub Pages** run for the published URL. In **Settings > Pages**, make sure the site's visibility is public so anyone can visit it.
